@@ -1,0 +1,48 @@
+body {
+    text-align: center;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    color: #222;
+    margin: 0;
+    padding: 40px;
+  }
+  
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #fff;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+  }
+  
+  p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+  }
+  
+  button {
+    padding: 12px 25px;
+    margin: 8px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.15s, background 0.3s;
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  }
+  
+  button:hover {
+    transform: scale(1.1);
+  }
+  
+  #plus { background: #4caf50; color: white; }
+  #minus { background: #f44336; color: white; }
+  #buy { background: #ff9800; color: white; }
+  
+  #msg {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 1.3rem;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+  }
